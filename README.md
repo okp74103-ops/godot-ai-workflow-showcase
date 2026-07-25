@@ -1,7 +1,8 @@
 # Godot AI Workflow Showcase
 
 This repository is a public preview of a Godot workflow shaped by local
-scanner, reportbook, and AI-guard tooling.
+scanner, reportbook, and AI-guard tooling. The showcase was refreshed on
+2026-07-25 alongside the current local-tool and commercial-package review.
 
 It is meant to answer one practical question:
 
@@ -40,6 +41,7 @@ Start here:
 - [Sanitized factory run sample](docs/SAMPLE_FACTORY_RUN.md)
 - [Copy AI intake sample](docs/SAMPLE_COPY_AI_INTAKE.md)
 - [Function connection report sample](docs/SAMPLE_FUNCTION_CONNECTION_REPORT.md)
+- [Release and public-boundary notes](docs/RELEASE_0_3_9.md)
 
 ## Result Preview
 
@@ -99,14 +101,17 @@ README.md
 
 ## itch.io
 
-The commercial download page will be linked here:
+The commercial download page is maintained separately:
 
-https://itch.io/
+https://okp74103-ops.itch.io/godot-project-scanner-lite
 
 The intended flow is two-way:
 
 - GitHub shows the public evidence, samples, and workflow.
 - itch.io provides packaged downloads, paid editions, and release files.
+
+The repository intentionally does not mirror the commercial ZIP, Windows
+executables, private scanner implementation, or private project/source data.
 
 ## License
 
