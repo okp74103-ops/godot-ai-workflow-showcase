@@ -29,3 +29,10 @@ Get-ChildItem -Recurse -File | Select-String -SimpleMatch -Pattern '<private-pat
 ```
 
 Expected result: no private paths, local machine paths, or credential-shaped strings.
+
+## Current distribution link
+
+The public showcase may link to the maintained commercial page, but must not
+copy its packaged downloads into this repository:
+
+https://okp74103-ops.itch.io/godot-project-scanner-lite
